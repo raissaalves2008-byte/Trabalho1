@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabela de Temperaturas da Semana</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            margin: 40px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        table {
+            width: 60%;
+            margin: 0 auto;
+            border-collapse: collapse;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #0077cc;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        caption {
+            caption-side: bottom;
+            padding: 10px;
+            font-style: italic;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Tabela de Temperaturas da Semana</h1>
+
+    <table>
+        <tr>
+            <th>Dia</th>
+            <th>Temperatura Mínima (°C)</th>
+            <th>Temperatura Máxima (°C)</th>
+            <th>Condição</th>
+        </tr>
+        <tr>
+            <td>Segunda-feira</td>
+            <td>18</td>
+            <td>27</td>
+            <td>Ensolarado</td>
+        </tr>
+        <tr>
+            <td>Terça-feira</td>
+            <td>19</td>
+            <td>28</td>
+            <td>Parcialmente nublado</td>
+        </tr>
+        <tr>
+            <td>Quarta-feira</td>
+            <td>20</td>
+            <td>26</td>
+            <td>Chuva leve</td>
+        </tr>
+        <tr>
+            <td>Quinta-feira</td>
+            <td>17</td>
+            <td>25</td>
+            <td>Nublado</td>
+        </tr>
+        <tr>
+            <td>Sexta-feira</td>
+            <td>16</td>
+            <td>24</td>
+            <td>Chuva</td>
+        </tr>
+        <tr>
+            <td>Sábado</td>
+            <td>18</td>
+            <td>29</td>
+            <td>Ensolarado</td>
+        </tr>
+        <tr>
+            <td>Domingo</td>
+            <td>19</td>
+            <td>30</td>
+            <td>Calor e sol</td>
+        </tr>
+        <caption>Temperaturas previstas para a semana.</caption>
+    </table>
+
+</body>
+</html>
